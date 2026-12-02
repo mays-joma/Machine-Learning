@@ -1,0 +1,8 @@
+Baseline (prior)       cvAUC=0.5000 thr=0.02 valcost=0.735 testAUC=0.5000 testF1=0.420 testcost=0.735 (1s)
+KNN (sklearn)          cvAUC=0.8385 thr=0.20 valcost=0.436 testAUC=0.8311 testF1=0.587 testcost=0.440 (4s)
+KNN (scratch)          cvAUC=0.8385 thr=0.21 valcost=0.435 testAUC=0.8313 testF1=0.589 testcost=0.440 (21s)
+Naive Bayes            cvAUC=0.8231 thr=0.69 valcost=0.460 testAUC=0.8116 testF1=0.587 testcost=0.491 (2s)
+Decision Tree          cvAUC=0.8290 thr=0.14 valcost=0.447 testAUC=0.8282 testF1=0.573 testcost=0.466 (10s)
+Random Forest          cvAUC=0.8483 thr=0.17 valcost=0.422 testAUC=0.8446 testF1=0.586 testcost=0.449 (39s)
+Logistic Regression    cvAUC=0.8463 thr=0.17 valcost=0.423 testAUC=0.8412 testF1=0.599 testcost=0.427 (2s)
+SVM (RBF)              cvAUC=0.8380 thr=0.13 valcost=0.435 testAUC=0.8313 testF1=0.579 testcost=0.439 (47s)

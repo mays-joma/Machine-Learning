@@ -1,0 +1,10 @@
+trial,cv_auc,val_cost,threshold,outcome
+REFERENCE: Logistic Regression (tuned C),0.8463106825288899,0.42296769613063545,0.16999999999999998,reference
+LR + class_weight='balanced',0.8462347372091295,0.4249201277955272,0.35000000000000003,no real change
+LR without TotalCharges (collinear with tenure x MonthlyCharges),0.8450566591979516,0.4311324103656372,0.13999999999999999,worse (failed trial)
+"LR without gender, PhoneService, MultipleLines (low MI)",0.8454130867229205,0.42243521476748314,0.16,no real change
+LR unscaled (raw features),0.8463446276818454,0.42243521476748314,0.16999999999999998,no real change
+REFERENCE: Random Forest (tuned),0.848269003312285,0.4222577209797657,0.16999999999999998,reference
+RF + class_weight='balanced_subsample',0.8479859002482166,0.4206602768903088,0.36000000000000004,no real change
+"Decision tree, unlimited depth (overfit trial)",0.655063187705599,0.8058217962371317,0.34,worse (failed trial)
+"Decision tree, depth 1 (stump, underfit trial)",0.7289341020743155,0.46521121760738376,0.07,worse (failed trial)

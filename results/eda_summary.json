@@ -1,0 +1,46 @@
+{
+  "n_records": 7043,
+  "n_features": 19,
+  "duplicates_without_id": 22,
+  "churn_rate": 0.2653698707936959,
+  "imbalance_ratio": 2.76832530765115,
+  "missing_TotalCharges": 11,
+  "missing_rows_tenure_values": [
+    0
+  ],
+  "other_missing": 0,
+  "outliers": {
+    "tenure": {
+      "min": 0.0,
+      "max": 72.0,
+      "mean": 32.37114865824223,
+      "n_iqr_outliers": 0
+    },
+    "MonthlyCharges": {
+      "min": 18.25,
+      "max": 118.75,
+      "mean": 64.76169246059918,
+      "n_iqr_outliers": 0
+    },
+    "TotalCharges": {
+      "min": 18.8,
+      "max": 8684.8,
+      "mean": 2283.300440841866,
+      "n_iqr_outliers": 0
+    }
+  },
+  "corr_TotalCharges_vs_tenure_x_Monthly": 0.9995605537972279,
+  "mutual_info_top5": {
+    "Contract": 0.0985,
+    "tenure": 0.0673,
+    "OnlineSecurity": 0.0647,
+    "TechSupport": 0.063,
+    "InternetService": 0.0556
+  },
+  "max_mutual_info": 0.09845305342598942,
+  "churn_rate_by_contract": {
+    "Month-to-month": 0.4270967741935484,
+    "One year": 0.11269517990495587,
+    "Two year": 0.02831858407079646
+  }
+}

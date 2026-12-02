@@ -1,0 +1,80 @@
+                               model  auc_raw  auc_scaled  f1_raw  f1_scaled
+0                         KNN (k=15)   0.7827      0.8236  0.4950     0.5841
+1                      SVM RBF (C=1)   0.7896      0.7973  0.0000     0.5744
+2                Logistic Reg. (C=1)   0.8463      0.8462  0.5934     0.5929
+3  Decision Tree (depth 5) [control]   0.8289      0.8289  0.5649     0.5649
+            model               variant  n_features     auc  auc_std      f1
+0   Logistic Reg.          All features          40  0.8455   0.0121  0.5889
+1   Logistic Reg.   SelectKBest(MI) k=5           5  0.8215   0.0088  0.5516
+2   Logistic Reg.  SelectKBest(MI) k=10          10  0.8408   0.0119  0.5743
+3   Logistic Reg.  SelectKBest(MI) k=15          15  0.8417   0.0128  0.5808
+4   Logistic Reg.  SelectKBest(MI) k=25          25  0.8438   0.0116  0.5872
+5   Logistic Reg.           PCA 5 comps           5  0.8412   0.0117  0.5834
+6   Logistic Reg.          PCA 10 comps          10  0.8412   0.0124  0.5811
+7   Logistic Reg.          PCA 15 comps          15  0.8404   0.0123  0.5805
+8   Logistic Reg.          PCA 25 comps          25  0.8456   0.0121  0.5891
+9      KNN (k=25)          All features          40  0.8323   0.0095  0.5998
+10     KNN (k=25)   SelectKBest(MI) k=5           5  0.8052   0.0104  0.4848
+11     KNN (k=25)  SelectKBest(MI) k=10          10  0.8343   0.0126  0.5697
+12     KNN (k=25)  SelectKBest(MI) k=15          15  0.8321   0.0119  0.5759
+13     KNN (k=25)  SelectKBest(MI) k=25          25  0.8332   0.0089  0.5799
+14     KNN (k=25)           PCA 5 comps           5  0.8366   0.0075  0.5806
+15     KNN (k=25)          PCA 10 comps          10  0.8286   0.0111  0.5593
+16     KNN (k=25)          PCA 15 comps          15  0.8277   0.0127  0.5888
+17     KNN (k=25)          PCA 25 comps          25  0.8323   0.0095  0.5998
+18  Random Forest          All features          40  0.8468   0.0091  0.5814
+19  Random Forest   SelectKBest(MI) k=5           5  0.8109   0.0106  0.5095
+20  Random Forest  SelectKBest(MI) k=10          10  0.8451   0.0114  0.5799
+21  Random Forest  SelectKBest(MI) k=15          15  0.8467   0.0105  0.5769
+22  Random Forest  SelectKBest(MI) k=25          25  0.8462   0.0093  0.5768
+23  Random Forest           PCA 5 comps           5  0.8426   0.0095  0.5718
+24  Random Forest          PCA 10 comps          10  0.8413   0.0107  0.5743
+25  Random Forest          PCA 15 comps          15  0.8397   0.0097  0.5641
+26  Random Forest          PCA 25 comps          25  0.8404   0.0104  0.5608
+                          model    value  train_auc  val_auc     gap
+0   KNN: number of neighbours k     1.00     0.9981   0.6469  0.3512
+1   KNN: number of neighbours k     3.00     0.9239   0.7381  0.1858
+2   KNN: number of neighbours k     5.00     0.8991   0.7778  0.1213
+3   KNN: number of neighbours k     9.00     0.8807   0.8080  0.0727
+4   KNN: number of neighbours k    15.00     0.8678   0.8236  0.0442
+5   KNN: number of neighbours k    25.00     0.8597   0.8323  0.0274
+6   KNN: number of neighbours k    41.00     0.8521   0.8350  0.0171
+7   KNN: number of neighbours k    61.00     0.8489   0.8373  0.0116
+8   KNN: number of neighbours k   101.00     0.8452   0.8380  0.0071
+9   KNN: number of neighbours k   151.00     0.8424   0.8374  0.0050
+10  KNN: number of neighbours k   201.00     0.8400   0.8367  0.0033
+11     Decision tree: max_depth     1.00     0.7289   0.7289 -0.0000
+12     Decision tree: max_depth     2.00     0.7921   0.7913  0.0008
+13     Decision tree: max_depth     3.00     0.8249   0.8160  0.0089
+14     Decision tree: max_depth     4.00     0.8415   0.8262  0.0153
+15     Decision tree: max_depth     5.00     0.8544   0.8289  0.0255
+16     Decision tree: max_depth     6.00     0.8695   0.8242  0.0454
+17     Decision tree: max_depth     7.00     0.8878   0.8101  0.0776
+18     Decision tree: max_depth     8.00     0.9100   0.7882  0.1218
+19     Decision tree: max_depth     9.00     0.9338   0.7645  0.1693
+20     Decision tree: max_depth    10.00     0.9553   0.7435  0.2118
+21     Decision tree: max_depth    11.00     0.9728   0.7178  0.2550
+22     Decision tree: max_depth    12.00     0.9847   0.7079  0.2767
+23     Decision tree: max_depth    13.00     0.9921   0.6879  0.3042
+24     Decision tree: max_depth    14.00     0.9959   0.6793  0.3166
+25     Decision tree: max_depth    15.00     0.9980   0.6759  0.3222
+26     Decision tree: max_depth    16.00     0.9992   0.6637  0.3355
+27     Decision tree: max_depth    17.00     0.9997   0.6636  0.3360
+28     Decision tree: max_depth    18.00     0.9998   0.6603  0.3395
+29     Decision tree: max_depth    19.00     0.9999   0.6568  0.3431
+30     Decision tree: max_depth    20.00     1.0000   0.6581  0.3419
+31     Random forest: max_depth     1.00     0.8287   0.8265  0.0022
+32     Random forest: max_depth     2.00     0.8372   0.8345  0.0027
+33     Random forest: max_depth     3.00     0.8422   0.8375  0.0046
+34     Random forest: max_depth     4.00     0.8515   0.8421  0.0094
+35     Random forest: max_depth     6.00     0.8755   0.8460  0.0295
+36     Random forest: max_depth     8.00     0.9154   0.8469  0.0685
+37     Random forest: max_depth    12.00     0.9894   0.8345  0.1549
+38     Random forest: max_depth    16.00     0.9998   0.8237  0.1761
+39     Random forest: max_depth    24.00     0.9999   0.8191  0.1809
+40             SVM RBF: C (log)     0.01     0.8293   0.8240  0.0053
+41             SVM RBF: C (log)     0.10     0.8318   0.8141  0.0177
+42             SVM RBF: C (log)     1.00     0.8626   0.7973  0.0653
+43             SVM RBF: C (log)    10.00     0.9236   0.7790  0.1446
+44             SVM RBF: C (log)   100.00     0.9711   0.7554  0.2158
+45             SVM RBF: C (log)  1000.00     0.9847   0.7325  0.2522

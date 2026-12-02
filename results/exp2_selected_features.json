@@ -1,0 +1,15 @@
+{
+  "n_features_after_encoding": 40,
+  "top10_selected": [
+    "tenure",
+    "MonthlyCharges",
+    "InternetService_Fiber optic",
+    "InternetService_No",
+    "OnlineSecurity_No",
+    "TechSupport_No",
+    "TechSupport_No internet service",
+    "Contract_Month-to-month",
+    "Contract_Two year",
+    "PaymentMethod_Electronic check"
+  ]
+}

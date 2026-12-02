@@ -1,0 +1,5 @@
+{
+  "leaky_auc": 0.6743052047634258,
+  "honest_auc": 0.4499283216601276,
+  "note": "500 pure-noise features, 1000 rows: true AUC is 0.5"
+}
