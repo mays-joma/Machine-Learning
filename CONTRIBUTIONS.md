@@ -1,8 +1,12 @@
-# Individual contribution statement  (TO BE COMPLETED BY THE TEAM - must be truthful)
+# Team contribution statement
 
-| Student | ID | Parts actually done by this student |
-|---|---|---|
-| [Name 1] | [ID] | e.g. data investigation, preprocessing, KNN-from-scratch, ... |
-| [Name 2] | [ID] | e.g. experiments, Streamlit app, report, ... |
+**Project:** Smart Telecom – Customer Churn Early Warning System
 
-Each student must be able to explain and modify ALL the code in the individual defense.
+| Student | Contribution | Share |
+|---|---|---:|
+| Mays Juma | Equal, shared contribution to problem definition, dataset investigation, preprocessing, model development and verification, experiments, Streamlit application, result analysis, report preparation, testing and defense preparation. | 50% |
+| Eman Abu Rida | Equal, shared contribution to problem definition, dataset investigation, preprocessing, model development and verification, experiments, Streamlit application, result analysis, report preparation, testing and defense preparation. | 50% |
+
+The team declares an equal 50/50 division of the overall project work. Both students are responsible for understanding the complete codebase and being able to reproduce, explain and modify the submitted work independently.
+
+Student IDs can be added to this statement if required by the instructor.

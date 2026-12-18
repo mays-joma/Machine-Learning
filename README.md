@@ -1,10 +1,34 @@
-# Machine Learning Decision Support System - Customer Churn Early Warning
+# Smart Telecom - Customer Churn Early Warning Decision Support System
 An-Najah National University - Data Mining & Machine Learning semester project.
 
 **Decision:** which telecom customers to contact with a retention offer. **Cost model:** missed churner (FN) = 5, needless offer (FP) = 1.
 **Data:** IBM Telco Customer Churn (7,043 rows, 19 features) - https://github.com/IBM/telco-customer-churn-on-icp4d (copy in `data/`).
 
-## Quick start
+## Quick start (Windows)
+
+Use Python 3.12 in a clean virtual environment. Open PowerShell in the `proj` folder:
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+Open the local URL printed by Streamlit (normally `http://localhost:8501`).
+
+To reproduce the experiments and regenerate the trained model and result files:
+
+```powershell
+python run_all.py
+python build_report.py
+pytest -q
+```
+
+The full experiment pipeline may take around 10-15 minutes or longer depending on the computer. If PowerShell blocks activation, run the commands using `.venv\Scripts\python.exe` directly instead.
+
+## Quick start (cross-platform)
 ```bash
 pip install -r requirements.txt
 python run_all.py            # EDA + all experiments + final model + tables/figures (~10-15 min, 1 CPU)
@@ -34,3 +58,9 @@ Seed 42 everywhere; fixed stratified 80/20 hold-out (test set used once for fina
 Final model: Logistic Regression + sigmoid calibration, threshold 0.17 chosen on validation data:
 ROC-AUC 0.841, recall 0.90, precision 0.45, expected cost 0.428 vs 0.735 for contacting everybody.
 See the report for experiments, robustness failures (LR is sensitive to missing values) and limitations.
+
+## Team
+- Mays Juma — 50%
+- Eman Abu Rida — 50%
+
+See `CONTRIBUTIONS.md` and `AI_DISCLOSURE.md`. The course brief requires disclosure of AI-assisted work.

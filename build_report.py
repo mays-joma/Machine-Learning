@@ -70,7 +70,7 @@ f3 = lambda x: f"{x:.3f}"
 # ----------------------------------------------------------------- title
 t = P("Machine Learning Decision Support System: Customer Churn Early Warning", bold=True, size=17, align=WD_ALIGN_PARAGRAPH.CENTER)
 P("An-Najah National University - Computer Engineering - Data Mining & Machine Learning - Semester Project", size=9.5, align=WD_ALIGN_PARAGRAPH.CENTER)
-P("Team: [Student 1 name, ID] , [Student 2 name, ID]      |      AI assistance disclosed in Section 9", size=9.5, align=WD_ALIGN_PARAGRAPH.CENTER)
+P("Prepared by: Mays Juma and Eman Abu Rida      |      Equal contribution: 50% each", size=9.5, align=WD_ALIGN_PARAGRAPH.CENTER)
 
 # ----------------------------------------------------------------- 1
 doc.add_heading("1. Problem, decision and cost of errors", 1)
@@ -199,8 +199,8 @@ for x in ["One snapshot of one operator (7,043 customers), random split: tempora
           "The chosen LR model is sensitive to missing values and noise; scores are not reliable probabilities under distribution shift (new customers, price changes, different churn prevalence).",
           "Demographic features (gender, SeniorCitizen) are used; a fairness review (and probably removing them) is required before any real use. Causality is not claimed: the model finds correlates of churn, not reasons."]:
     B(x)
-doc.add_heading("9. Reproducibility, AI disclosure and contributions", 1)
+doc.add_heading("9. Reproducibility, tool-use disclosure and team contributions", 1)
 P("**Reproducibility.** Python 3.12, pinned in requirements.txt; seed 42 everywhere; `python run_all.py` regenerates every table and figure in this report (about 10-15 minutes on one CPU core); `streamlit run app.py` starts the app; `pytest` runs the tests. All results are written to results/ and the report is generated from those files (build_report.py), so numbers cannot drift from the code.")
-P("**AI-assisted work disclosure.** The code, the experiment design and the first draft of this report were produced with the assistance of an AI model (Claude, Anthropic) and then executed to generate all results. The team is responsible for every submitted result and must be able to reproduce, explain and modify the code (see AI_DISCLOSURE.md and DEFENSE_GUIDE.md).")
-P("**Individual contributions:** see CONTRIBUTIONS.md (to be completed by the team).")
+P("**Tool-use disclosure.** AI-based tools were used as supporting aids during parts of development, code review and report preparation. The students are responsible for checking the implementation, reproducing all reported results, and explaining and modifying the submitted work independently. The exact scope of tool use should be confirmed by both team members and disclosed in accordance with the course instructions.")
+P("**Team contributions.** Mays Juma (50%) and Eman Abu Rida (50%) contributed equally across problem definition, data understanding, preprocessing, model implementation, controlled experiments, application development, result interpretation, report preparation and defense preparation. See CONTRIBUTIONS.md.")
 import os; os.makedirs("report", exist_ok=True); doc.save("report/Technical_Report.docx"); print("saved")

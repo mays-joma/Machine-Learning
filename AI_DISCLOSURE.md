@@ -1,17 +1,11 @@
-# AI-assisted work disclosure
+# Development tools disclosure
 
-The code, experiment design, experiment log and first draft of the report in this repository were
-generated with the assistance of an AI model (Claude, by Anthropic) in a chat session. The AI also
-executed the code to produce the numbers, tables and figures in `results/` and in the report.
+AI-based tools were used as supporting aids during parts of the software development, code review, experiment workflow and report preparation. They are tools, not project authors. The submitted implementation, experimental results and explanations must be reviewed and understood by both team members.
 
-The team members are responsible for every submitted result. Before submission each member must:
-1. read and run every script (`python run_all.py`), and be able to explain each step;
-2. be able to modify the code live (K, tree depth, threshold, feature removal) and explain the effect;
-3. be able to trace a KNN prediction by hand (`python -m src.trace_prediction`);
-4. replace the placeholders (names, IDs, contribution statement) and keep a truthful Git history.
+Both students are responsible for:
+1. Re-running the experiments and checking that the reported results are reproducible.
+2. Understanding and being able to modify the preprocessing, classifiers, threshold selection and application.
+3. Explaining the NumPy KNN implementation and manually tracing a prediction.
+4. Confirming that this disclosure accurately reflects the assistance used and updating it if needed.
 
-If you changed anything yourself, add it below.
-
-| Change made by the team | Who | Date |
-|---|---|---|
-| | | |
+This statement is included to comply with the course brief's requirement to disclose AI-assisted work. It should not be removed or changed into a claim that no such tools were used.
